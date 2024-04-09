@@ -27,10 +27,10 @@
      * ![gambar 6](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar6.png)
 
   * Selanjutnya Pilih "Time & Date" untuk melakukan setting timezone
-     * ![gambar 6](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%206.png)
+     * ![gambar 7](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar7.png)
 
   * Atur timezone sesuai lokasi lalu pilih "Done"
-     * ![gambar 7](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%207.png)
+     * ![gambar 8](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar8.png)
 
   * Pilih "Begin Installation" lalu tunggu proses installasi selesai
      * ![gambar 8](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%208.png)
