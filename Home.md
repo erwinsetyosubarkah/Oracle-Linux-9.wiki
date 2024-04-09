@@ -1,8 +1,8 @@
 
 # Tutorial Oracle Linux 9
 1. _**[Instalasi Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Oracle-Linux-9)**_
-2. Tips-Trik Fedora 38
-   * [Install KDE Plasma di Fedora 38](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Install-KDE-Plasma-di-Fedora-38)
+2. Tips-Trik Oracle Linux 9
+   * [Install KDE Plasma di Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Install-KDE-Plasma-di-Oracle-Linux-9)
 3. Membangun Web Server
    * [Installasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-dan-Konfigurasi-Nginx)
 
