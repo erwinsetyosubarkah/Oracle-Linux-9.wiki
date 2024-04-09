@@ -1,23 +1,39 @@
 # Install KDE Plasma di Oracle Linux 9
 
-  * Menginstal lingkungan desktop KDE cukup mudah. Mulailah dengan membuka terminal baris perintah dan mengetikkan perintah dnf berikut untuk menginstal paket grup @kde-desktop. Disarankan juga untuk memastikan sistem Anda benar-benar mutakhir sebelum menginstal GUI.
-    ```
-    sudo dnf update -y
-    sudo dnf install @kde-desktop
-    ``` 
+* Menginstal lingkungan desktop KDE cukup mudah. Mulailah dengan membuka terminal baris perintah dan mengetikkan perintah dnf berikut. Disarankan juga untuk memastikan sistem Anda benar-benar mutakhir sebelum menginstal GUI.
+  ```
+  sudo dnf -y update && sudo dnf -y upgrade
+  ``` 
 
-* Setelah instalasi selesai, Anda mungkin perlu mengatur sistem Fedora Linux Anda untuk melakukan booting ke target grafis secara default. Ini hanya diperlukan jika sebelumnya Anda belum menginstal GUI apa pun. Jalankan perintah di bawah ini:
-    ```
-    sudo systemctl set-default graphical.target
-    ``` 
+* Setelah instalasi selesai silahkan cek group "KDE Plasma Workspaces":
+  ```
+  sudo dnf group info "KDE Plasma Workspaces"
+  ``` 
 
-* Jika Anda tidak menerima petunjuk tentang perubahan window manager Anda, Anda harus mengaktifkan window manager sddm secara manual untuk memulai secara otomatis. Sebelum melakukan itu, pastikan gdm window manager dinonaktifkan (dengan asumsi Anda saat ini telah menginstal GNOME).
-    ```
-    sudo systemctl disable gdm
-    sudo systemctl enable sddm
-    ``` 
+* Jika menampilkan seperti gambar dibawah ini, berarti group "KDE Plasma Workspaces" belum tersedia.
+  * ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar1.png)
+
+* Silahkan lakukan installasi Fedora epel repository:
+  ```
+  sudo rpm -ivh https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm
+  ``` 
+
+* Enable repository CRB ( Code Ready Builder )
+  ```
+  sudo dnf config-manager --enable ol9_codeready_builder
+  ```
+
+* Lakukan upgrade sistem
+  ```
+  sudo dnf -y upgrade
+  ```
+
+* Selanjutnya lakukan proses install "KDE Plasma Workspaces"
+  ```
+  sudo dnf groupinstall -y "KDE Plasma Workspaces"
+  ```
 
 * Setelah itu, Anda dapat me-reboot sistem Fedora Linux Anda dan memuatnya ke lingkungan desktop KDE Plasma yang baru Anda instal.
-    ```
-    sudo reboot
-    ``` 
+  ```
+  sudo reboot
+  ``` 
