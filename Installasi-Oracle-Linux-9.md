@@ -32,10 +32,22 @@
   * Atur timezone sesuai lokasi lalu pilih "Done"
      * ![gambar 8](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar8.png)
 
-  * Pilih "Begin Installation" lalu tunggu proses installasi selesai
-     * ![gambar 8](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%208.png)
+  * Selanjutnya Pilih "Root Password" untuk melakukan setting password user root
+     * ![gambar 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar9.png)
 
-     * ![gambar 9](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%209.png)
+  * Atur Password untuk user root lalu pilih "Done"
+     * ![gambar 10](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar10.png)
+
+  * Selanjutnya Pilih "User Creation" untuk membuat user baru
+     * ![gambar 11](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar11.png)
+
+  * Atur Password untuk user root lalu pilih "Done"
+     * ![gambar 12](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar12.png)
+
+  * Pilih "Begin Installation" lalu tunggu proses installasi selesai
+     * ![gambar 13](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar13.png)
+
+     * ![gambar 14](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar14.png)
 
   * Pilih "Finish Installation"
      * ![gambar 10](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2010.png)
