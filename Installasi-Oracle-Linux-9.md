@@ -53,30 +53,14 @@
      * ![gambar 15](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar15.png)
 
   * Lalu restart Komputer dan cabut usb bootable atau DVD bootable kemudian booting via Hardisk/SSD
-    * ![gambar 11](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2011.png)
 
-  * Kemudian Tampil seperti gambar dibawah ini. Kemudian pilih "Start Setup"
-    * ![gambar 12](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2012.png)
+  * Kemudian Tampil layar login. silahkan login sesuai user yang telah dibuat saat installasi
+     * ![gambar 16](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar16.png)
 
-  * Pada halaman Privacy pilih "Next"
-    * ![gambar 13](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2013.png)
+  * Kemudian Tampil seperti gambar dibawah ini. Kemudian pilih "No Thanks" proses instalasi Oracle Linux 9 selesai
+     * ![gambar 17](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar17.png)
 
-  * Kemudian pilih "Enable Third-Party Repositories" dan pilih "Next"
-    * ![gambar 14](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2014.png)
-
-  * Isikan Form Fullname dan Username sesuai keinginan kemudian pilih "Next"
-    * ![gambar 15](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2015.png)
-
-  * Isikan Form Password dan Confirm Password sesuai keinginan kemudian pilih "Next"
-    * ![gambar 16](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2016.png)
-
-  * Pilih "Start Using Fedora Linux"
-    * ![gambar 17](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2017.png)
-
-  * Jika keluar jendela Gnome Tour pilih "No Thanks" dan proses instalasi Fedora 38 selesai
-    * ![gambar 18](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2018.png)
-
-* Selanjutnya untuk mengupdate sistem Fedora silahkan buka terminal dan jalankan update dan jika diminta memasukan password maka masukan password user yang digunakan
+* Selanjutnya untuk mengupdate sistem Oracle Linux 9 silahkan buka terminal dan jalankan update dan jika diminta memasukan password maka masukan password user yang digunakan
   * `sudo dnf update`
 
 * Kemudian untuk menambahkan minimise dan maximise install gnome-tweaks
