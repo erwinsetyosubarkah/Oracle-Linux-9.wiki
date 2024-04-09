@@ -60,14 +60,27 @@
   * Kemudian Tampil seperti gambar dibawah ini. Kemudian pilih "No Thanks" proses instalasi Oracle Linux 9 selesai
      * ![gambar 17](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar17.png)
 
-* Selanjutnya untuk mengupdate sistem Oracle Linux 9 silahkan buka terminal dan jalankan update dan jika diminta memasukan password maka masukan password user yang digunakan
-  * `sudo dnf update`
+* Kemudian untuk melakukan update sistem Oracle Linux 9 harus dilakukan dari user root atau user dengan akses sudo secara defaut ketika kita membuat user saat instalasi tidak memiliki akses sudo. Untuk membuat user tertentu memiliki akses sudo maka silahkan logout dan login dengan user root.
+
+* Kemudian ketikan perintah berikut pada terminal untuk memberikan akses sudo pada user tertentu. (dalam contoh ini saya memberikan akses sudo pada user erwin yang telah saya buat saat proses instalasi.
+  ```
+  usermod –a –G wheel erwin
+  ``` 
+
+* Selanjutnya untuk mengupdate sistem Oracle Linux 9 silahkan login sebagai root atau user dengan akses sudo kemudian buka terminal dan jalankan update dan jika diminta memasukan password maka masukan password user yang digunakan
+  ```  
+  sudo dnf update
+  ```
 
 * Kemudian untuk menambahkan minimise dan maximise install gnome-tweaks
-  * `sudo dnf install gnome-tweaks`
+  ```
+  sudo dnf install gnome-tweaks
+  ```
 
 * Lalu jalankan gnome-tweaks
-  * `gnome-tweaks`
+  ```
+  gnome-tweaks
+  ```
 
 * Pilih "Continue"
   * ![gambar 19](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2019.png)
