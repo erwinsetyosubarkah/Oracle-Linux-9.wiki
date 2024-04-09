@@ -18,7 +18,10 @@
      * ![gambar 3](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar3.png)
 
   * Pada bagian ini anda diminta untuk menentukan lokasi dimana oracle linux 9 akan diinstalasi dan membuat partisi dalam hal ini saya pilih "Automatic" kemudian pilih "Done"
-     * ![gambar 3](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar4.png)
+     * ![gambar 4](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar4.png)
+
+  * Pilih "Software Selection" untuk menentukan jenis Os Oracle Linux 9 yang akan diinstall
+     * ![gambar 5](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar5.png)
 
   * Selanjutnya Pilih "Time & Date" untuk melakukan setting timezone
      * ![gambar 6](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%206.png)
