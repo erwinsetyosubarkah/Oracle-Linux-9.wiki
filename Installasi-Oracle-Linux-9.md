@@ -49,8 +49,8 @@
 
      * ![gambar 14](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar14.png)
 
-  * Pilih "Finish Installation"
-     * ![gambar 10](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2010.png)
+  * Pilih "Reboot System"
+     * ![gambar 15](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar15.png)
 
   * Lalu restart Komputer dan cabut usb bootable atau DVD bootable kemudian booting via Hardisk/SSD
     * ![gambar 11](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2011.png)
