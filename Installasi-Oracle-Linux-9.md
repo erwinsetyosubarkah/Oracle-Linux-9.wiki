@@ -1,6 +1,6 @@
 # Installasi Oracle Linux 9
 ***
-* Download Iso Installer Oracle Linux 9 -> [Download](https://yum.oracle.com/oracle-linux-isos.html)
+* Download Iso Installer Oracle Linux 9.3 -> [Download](https://yum.oracle.com/oracle-linux-isos.html)
 
 * Buat file iso tersebut menjadi usb bootable installer atau DVD bottable installer
 
