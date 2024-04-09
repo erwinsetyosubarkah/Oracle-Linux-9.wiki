@@ -9,7 +9,7 @@
 * Selanjutnya ikuti langkah berikut
 
   * Pilih "Start Fedora-Workstation-Live 38" kemudian Enter
-     * ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%201.png)
+     * ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar1.png)
 
   * Pilih "Install Fedora..."
      * ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%202.png)
