@@ -8,7 +8,7 @@
 
 * Selanjutnya ikuti langkah berikut
 
-  * Pilih "Install Oracle 9.3.0" kemudian Enter
+  * Pilih "Install Oracle Linux 9.3.0" kemudian Enter
      * ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar1.png)
 
   * Pilih "Install Fedora..."
