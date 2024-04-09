@@ -11,7 +11,7 @@
   ``` 
 
 * Jika menampilkan seperti gambar dibawah ini, berarti group "KDE Plasma Workspaces" belum tersedia.
-  * ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar1.png)
+  * ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Install%20KDE%20Plasma%20di%20Oracle%20Linux%209/gambar1.png)
 
 * Silahkan lakukan installasi Fedora epel repository:
   ```
