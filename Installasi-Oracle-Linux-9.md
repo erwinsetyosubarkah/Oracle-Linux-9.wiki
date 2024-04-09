@@ -23,7 +23,7 @@
   * Pilih "Software Selection" untuk menentukan jenis Os Oracle Linux 9 yang akan diinstall
      * ![gambar 5](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar5.png)
 
-  * Pada bagian "Base Environment" silahkan pilih jenis Os Oracle Linux 9 yang akan diinstal, pada bagian "Additional software for Selected Environment" silahkan pilih software apa saja yang di perlukan atau boleh juga dipilih semua dan dalam hal ini saya memilih Base Environment -> Workstation serta memili semua Additional Software.
+  * Pada bagian "Base Environment" silahkan pilih jenis Os Oracle Linux 9 yang akan diinstal, pada bagian "Additional software for Selected Environment" silahkan pilih software apa saja yang di perlukan atau boleh juga dipilih semua dan dalam hal ini saya memilih Base Environment -> Workstation serta memili semua Additional Software. Kemudian pilih "Done"
      * ![gambar 6](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar6.png)
 
   * Selanjutnya Pilih "Time & Date" untuk melakukan setting timezone
