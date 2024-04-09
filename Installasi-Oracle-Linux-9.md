@@ -83,13 +83,13 @@
   ```
 
 * Pilih "Continue"
-  * ![gambar 19](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2019.png)
+  * ![gambar 18](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar18.png)
 
 * Pilih "Window Titlebars"
-  * ![gambar 20](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2020.png)
+  * ![gambar 19](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar19.png)
 
 * Atifkan togle Maximise dan Minimise lalu pilih "close"
-  * ![gambar 21](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20Fedora%2038/gambar%2021.png)
+  * ![gambar 20](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Oracle%20Linux%209/gambar20.png)
 
 ***
-Selesai sudah Tutorial Installasi Linux Fedora 38
+Selesai sudah Tutorial Installasi Oracle Linux 9
