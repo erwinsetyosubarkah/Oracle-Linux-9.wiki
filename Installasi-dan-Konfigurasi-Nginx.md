@@ -24,10 +24,10 @@
   ```
   sudo systemctl status nginx
   ```
-  <br> ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%201.png)
+  <br> ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20dan%20Konfigurasi%20Nginx/gambar1.png)
 
 * Test juga dengan menggunakan browser dengan mengakses url -> localhost 
-  <br>![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%202.png)
+  <br>![gambar 2](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20dan%20Konfigurasi%20Nginx/gambar2.png)
 
 
 ***
@@ -133,7 +133,7 @@ Sebelum kita menyiapkan host virtual untuk dua domain, kita perlu membuat dua di
   include /etc/nginx/sites-enabled/*.conf;
   server_names_hash_bucket_size 64;
   ```
-  ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%203.jpg)
+  ![gambar 3](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20dan%20Konfigurasi%20Nginx/gambar3.png)
   Sementara baris pertama menginstruksikan Nginx untuk memeriksa direktori yang mengaktifkan situs, baris kedua meningkatkan berapa banyak memori yang dicadangkan untuk memeriksa beberapa nama domain.
 
 * Simpan file dan keluar.
@@ -248,17 +248,17 @@ sudo systemctl restart nginx
 ```
 www.website1.com
 ```
-![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%204.jpg)
+![gambar 4](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20dan%20Konfigurasi%20Nginx/gambar4.png)
 
 <br>Buka browser dan ketik URL domain kedua:
 ```
 www.website2.com
 ```
-![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Install%20dan%20Konfigurasi%20Nginx/gambar%205.jpg)
+![gambar 5](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20dan%20Konfigurasi%20Nginx/gambar5.png)
 
 <br>Anda akan melihat konten yang dibuat untuk halaman demo di Langkah 2.
 
-* Pada fedora agar website1 dan website2 bisa diakses dari luar atau dari pc lain maka harus membuka port http dan https secara public dengan kode berikut:
+* Pada oracle linux agar website1 dan website2 bisa diakses dari luar atau dari pc lain maka harus membuka port http dan https secara public dengan kode berikut:
   ```
   sudo firewall-cmd --zone=public --permanent --add-service=http
   sudo firewall-cmd --zone=public --permanent --add-service=https
