@@ -59,6 +59,11 @@
   sudo setfacl -R -m d:u:nginx:rwx /var/www/website2.com/html
   ```
 
+* Jalankan perintah berikut untuk memberikan ijin konteks keamanan SELinux yang sesuai
+  ```
+  sudo chcon -Rt httpd_sys_content_t /var/www
+  ```
+
 * Terakhir, berikan izin membaca untuk semua file di dalam direktori **_/var/www_** menggunakan perintah chmod:
   ```
   sudo chmod -R 755 /var/www 
