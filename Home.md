@@ -7,6 +7,7 @@
    * [Custom Resolution Screen pada Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Custom-Resolution-Screen-pada-Oracle-Linux-9)
    * [Konfigurasi DNF proxy pada Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Konfigurasi-DNF-proxy-pada-Oracle-Linux-9)
    * [Setting Proxy Client pada Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Setting-Proxy-Client-pada-Oracle-Linux-9)
+   * [Menjalankan VSCode sebagai Root di Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Menjalankan-VSCode-sebagai-Root-di-Oracle-Linux-9)
 3. Membangun Web Server
    * [Installasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-dan-Konfigurasi-Nginx)
 
