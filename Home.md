@@ -5,6 +5,7 @@
    * [Install KDE Plasma di Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Install-KDE-Plasma-di-Oracle-Linux-9)
    * [Install Java JDK](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Install-Java-JDK)
    * [Custom Resolution Screen pada Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Custom-Resolution-Screen-pada-Oracle-Linux-9)
+   * [Konfigurasi DNF proxy pada Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Konfigurasi-DNF-proxy-pada-Oracle-Linux-9)
 3. Membangun Web Server
    * [Installasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-dan-Konfigurasi-Nginx)
 
