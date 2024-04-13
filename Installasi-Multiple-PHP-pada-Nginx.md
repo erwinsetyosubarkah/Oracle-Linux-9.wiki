@@ -89,7 +89,7 @@
     ```
 
   * Kemudian rubah baris berikut ini
-    ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%201.png)
+    ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar1.png)
    
   * Buat folder php-fpm
     ```
@@ -209,7 +209,7 @@
     ```
 
   * Kemudian rubah baris berikut ini
-    ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%202.png)
+    ![gambar 2](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar2.png)
 
   * Buat folder php-fpm
     ```
@@ -279,7 +279,7 @@
     ```
 
   * Maka akan menjadi seperti gambar dibawah ini
-    ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%203.png)
+    ![gambar 3](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar3.png)
 
   * Buka file website1.com.conf pada folder /etc/nginx/sites-available/
     ```
@@ -300,7 +300,7 @@
     ```
 
   * Maka akan menjadi seperti gambar dibawah ini
-    ![gambar 4](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%204.png)
+    ![gambar 4](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar4.png)
 
   * Untuk membuat symlink global dengan membuat symlink di folder /usr/local/bin
     ```
@@ -320,7 +320,7 @@
     sudo systemctl status nginx.service
     ```
   * Perhatikan status nginx 
-    ![gambar 5](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%205.png)
+    ![gambar 5](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar5.png)
 
   * Jika status nginx 'Active' maka restart nginx
     ```
@@ -336,7 +336,7 @@
     ```
     sudo getsebool -a | grep httpd
     ```
-    ![gambar 6](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar%206.png)
+    ![gambar 6](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20pada%20Nginx/gambar6.png)
 
   * Perhatikan gambar diatas, jika httpd_can_network_connect sudah belum on maka jalankan perintah berikut
     ```
