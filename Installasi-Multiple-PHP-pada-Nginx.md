@@ -80,7 +80,7 @@
     sudo mkdir /usr/local/php81/etc/php-fpm.d/
     ```
 
-  * Download file [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) dan letakan di folder /usr/local/php81/etc/php-fpm.d/ dengan nama [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) kemudian letakan di dalam folder /usr/local/php81/etc/php-fpm.d/
+  * Download file [www.conf](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/www.conf) dan letakan di folder /usr/local/php81/etc/php-fpm.d/ dengan nama [www.conf](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/www.conf) kemudian letakan di dalam folder /usr/local/php81/etc/php-fpm.d/
 
   * Setting access port untuk php 81 misalkan port 9081
     silahkan buka file www.conf
@@ -200,7 +200,7 @@
     sudo mkdir /usr/local/php73/etc/php-fpm.d/
     ```
 
-  * Download file [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) dan letakan di folder /usr/local/php73/etc/php-fpm.d/ dengan nama [www.conf](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/www.conf) kemudian letakan di dalam folder /usr/local/php73/etc/php-fpm.d/
+  * Download file [www.conf](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/www.conf) dan letakan di folder /usr/local/php73/etc/php-fpm.d/ dengan nama [www.conf](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/www.conf) kemudian letakan di dalam folder /usr/local/php73/etc/php-fpm.d/
 
   * Setting access port untuk php 73 misalkan port 9073
     silahkan buka file www.conf
@@ -259,7 +259,7 @@
 
 ## Step 4: Konfigurasi vhost pada web server nginx dan membuat symlink
 
-  * Melakukan konfigurasi conf nginx untuk website1.com dan website2.com (lihat cara membuatnya di [Instalasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-dan-Konfigurasi-Nginx)
+  * Melakukan konfigurasi conf nginx untuk website1.com dan website2.com (lihat cara membuatnya di [Instalasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-dan-Konfigurasi-Nginx)
   * Buka file website1.com.conf pada folder /etc/nginx/sites-available/
     ```
     sudo vi /etc/nginx/sites-available/website1.com.conf
