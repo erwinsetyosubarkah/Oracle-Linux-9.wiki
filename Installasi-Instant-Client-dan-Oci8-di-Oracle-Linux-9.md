@@ -111,11 +111,11 @@
      sudo make install
      ```
    * Maka akan menghasilkan output seperti berikut
-     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Fedora%2038/gambar1.png)
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Oracle%20Linux%209/gambar1.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi oci8 (sesuaikan dengan output masing-masing)
    
-   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
      ```
      sudo vi /usr/local/php81/lib/php.ini
      ``` 
@@ -143,4 +143,4 @@
      ```
 
    * Kemudian cek dengan phpinfo jika oci8 berhasil diinstall maka di phpinfo akan terdapat bagian oci8 seperti gambar dibawah ini
-     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Fedora%2038/gambar2.png)
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Instant%20Client%20dan%20Oci8%20di%20Oracle%20Linux%209/gambar2.png)
