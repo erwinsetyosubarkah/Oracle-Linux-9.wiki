@@ -10,5 +10,7 @@
    * [Menjalankan VSCode sebagai Root di Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Menjalankan-VSCode-sebagai-Root-di-Oracle-Linux-9)
 3. Membangun Web Server
    * [Installasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-dan-Konfigurasi-Nginx)
-   * [Installasi Multiple PHP pada Nginx](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)
+   * Installasi Multiple PHP dan Extension via Source Code
+     * [Installasi Multiple PHP pada Nginx](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)
+   * Installasi Multiple PHP dan Extension via Repository Epel
 
