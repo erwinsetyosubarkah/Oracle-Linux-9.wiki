@@ -39,33 +39,33 @@
  * Maka akan menghasilkan output seperti berikut
      ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20PHP%20Extension%20PDO%20dan%20PDO_OCI/gambar1.png)
 
-   * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi PDO (sesuaikan dengan output masing-masing)
+ * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi PDO (sesuaikan dengan output masing-masing)
 
-   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
-     ```
-     sudo vi /usr/local/php81/lib/php.ini
-     ``` 
+ * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
+   ```
+   sudo vi /usr/local/php81/lib/php.ini
+   ``` 
 
-   * Cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install pdo pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
-     ```
-     extension_dir = "/usr/local/php81/lib/php/extensions/no-debug-non-zts-20210902/"
-     ```
+ * Cari bagian extension_dir kemudian rubah isinya lokasi folder dimana lokasi output hasil make install pdo pada gambar diatas yang ditandai merah sesuaikan dengan output masing-masing. Atau jika belum ada extension_dir maka tambahkan. Perhatikan juga jangan sampai diawali tanda ; di sebelum extension_dir
+   ```
+   extension_dir = "/usr/local/php81/lib/php/extensions/no-debug-non-zts-20210902/"
+   ```
    
-   * Cari bagian extension=pdo.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
-     ```
-     extension=pdo.so
-     ```
-   * Kemudian simpan
+ * Cari bagian extension=pdo.so hilangkan tanda ; jika diawali tanda ; atau jika belum ada tambahkan manual baris berikut
+   ```
+   extension=pdo.so
+   ```
+ * Kemudian simpan
     
-   * Kemudian restart nginx
-     ```
-     sudo service nginx restart
-     ```
+ * Kemudian restart nginx
+   ```
+   sudo service nginx restart
+   ```
 
-   * Kemudian restart php dalam hal ini saya menggunakan php81 (sesuaikan dengan versi php masing-masing)
-     ```
-     sudo service php81-fpm restart
-     ```
+ * Kemudian restart php dalam hal ini saya menggunakan php81 (sesuaikan dengan versi php masing-masing)
+   ```
+   sudo service php81-fpm restart
+   ```
 
 
 ## Step 2: Installasi PDO_OCI
