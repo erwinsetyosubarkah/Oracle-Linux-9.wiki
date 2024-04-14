@@ -13,5 +13,6 @@
    * Installasi Multiple PHP dan Extension via Source Code
      * [Installasi Multiple PHP pada Nginx](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)
      * [Installasi Instant Client dan Oci8 di Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Instant-Client-dan-Oci8-di-Oracle-Linux-9)
+     * [Installasi PHP Extension PDO dan PDO_OCI](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-PDO-dan-PDO_OCI)
    * Installasi Multiple PHP dan Extension via Repository Epel
 
