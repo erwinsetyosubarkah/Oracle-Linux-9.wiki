@@ -16,6 +16,6 @@
      * [Installasi PHP Extension PDO dan PDO_OCI](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-PDO-dan-PDO_OCI)
      * [Installasi PHP Extension BCMATH, BZ2, CALENDAR](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-BCMATH,-BZ2,-CALENDAR)
      * [Installasi PHP Extension CURL, FILEINFO, GD](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-CURL,-FILEINFO,-GD)
-     * [Installasi PHP Extension INTL, MBSTRING, EXIF](hhttps://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-INTL,-MBSTRING,-EXIF)
+     * [Installasi PHP Extension INTL, MBSTRING, EXIF](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-INTL,-MBSTRING,-EXIF)
    * Installasi Multiple PHP dan Extension via Repository Epel
 
