@@ -35,11 +35,11 @@
      ```
 
    * Maka akan menghasilkan output seperti berikut
-     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20BCMATH%2C%20BZ2%2C%20CALENDAR/gambar1.png)
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20PHP%20Extension%20BCMATH%2C%20BZ2%2C%20CALENDAR/gambar1.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi BCMATH (sesuaikan dengan output masing-masing)
 
-   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
      ```
      sudo vi /usr/local/php81/lib/php.ini
      ``` 
@@ -102,11 +102,11 @@
      ```
 
    * Maka akan menghasilkan output seperti berikut
-     ![gambar 2](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20BCMATH%2C%20BZ2%2C%20CALENDAR/gambar2.png)
+     ![gambar 2](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20PHP%20Extension%20BCMATH%2C%20BZ2%2C%20CALENDAR/gambar2.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi BZ2 (sesuaikan dengan output masing-masing)
 
-   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
      ```
      sudo vi /usr/local/php81/lib/php.ini
      ``` 
@@ -169,11 +169,11 @@
      ```
 
    * Maka akan menghasilkan output seperti berikut
-     ![gambar 3](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20BCMATH%2C%20BZ2%2C%20CALENDAR/gambar3.png)
+     ![gambar 3](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20PHP%20Extension%20BCMATH%2C%20BZ2%2C%20CALENDAR/gambar3.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi CALENDAR (sesuaikan dengan output masing-masing)
 
-   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
      ```
      sudo vi /usr/local/php81/lib/php.ini
      ``` 
