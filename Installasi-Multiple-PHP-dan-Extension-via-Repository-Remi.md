@@ -1,4 +1,4 @@
-## Step 1: Install php 7.4
+## Step 1: Install Epel Releas dan Remi Repository
    * Install epel-release
      ```
      sudo dnf install epel-release -y
@@ -17,6 +17,8 @@
    * Perhatikan yang ditandai merah merupakan versi php yang tersedia
      <br>![gambar1](https://kawanerror.my.id/category/viral/feed/)
 
+## Step 2: Install php 7.4
+
    * Install php versi 7.4 dan php-fpm
      ```
      sudo dnf install php74 php74-php-fpm
@@ -29,48 +31,53 @@
    * Karena kita menggunakan web server nginx maka kita rubah _**user = nginx**_ dan _**group = nginx**_ dan rubah **_listen = 127.0.0.1:9074_** jika sudah maka akan menjadi seperti di gambar berikut 
      <br>![gambar 2](https://kawanerror.my.id/category/viral/feed/)
 
-
-## Step 2: Instalasi nodeJS 16
-
-   * Extract file hasil download nodejs 16 yaitu file node-v16.20.2-linux-x64.tar.gz arahkan ke folder /usr/local/node/
+   * Buka port 9074 agar bisa digunakan oleh service php74-php-fpm
      ```
-     sudo tar -zxf node-v16.20.2-linux-x64.tar.gz -C /usr/local/node/
-     ```
-   * Maka hasil extract akan berada dalam folder /usr/local/node/
-   * Rename folder hasil extract node-v16.20.2-linux-x64.tar.gz menjadi node16
-     ```
-     sudo mv /usr/local/node/node-v16.20.2-linux-x64 /usr/local/node/node16
+     sudo semanage port -a -t http_port_t -p tcp 9074
      ```
 
-   * Hapus file node-v16.20.2-linux-x64.tar.gz yang sudah diextract
+   * Jalankan service php74
      ```
-     sudo rm node-v16.20.2-linux-x64.tar.gz
-     ```
-
-## Step 3: Instalasi nodeJS 18
-
-   * Extract file hasil download nodejs 18 yaitu file node-v18.20.2-linux-x64.tar.gz arahkan ke folder /usr/local/node/
-     ```
-     sudo tar -zxf node-v18.20.2-linux-x64.tar.gz -C /usr/local/node/
-     ```
-   * Maka hasil extract akan berada dalam folder /usr/local/node/
-   * Rename folder hasil extract node-v18.20.2-linux-x64.tar.gz menjadi node16
-     ```
-     sudo mv /usr/local/node/node-v18.20.2-linux-x64 /usr/local/node/node18
+     sudo systemctl start php74-php-fpm
      ```
 
-   * Hapus file node-v18.20.2-linux-x64.tar.gz yang sudah diextract
+   * Enable service php74
      ```
-     sudo rm node-v18.20.2-linux-x64.tar.gz
-     ```
-
-## Step 4: Testing
-
-   * coba testing dengan menjalankan perintah berikut:
-     ```
-     /usr/local/node/node16/bin/node -v
+     sudo systemctl enable php74-php-fpm
      ```
 
+   * Cek status service php74 jika berjalan dengan baik maka status akan aktiv seperti di gambar berikut 
+     <br>![gambar 3](https://kawanerror.my.id/category/viral/feed/)
+
+
+## Step 2: Install php 8.1
+
+   * Install php versi 8.1 dan php-fpm
      ```
-     /usr/local/node/node18/bin/node -v
+     sudo dnf install php81 php81-php-fpm
      ```
+   * Buka file www.conf dengan menggunakan vi editor
+     ```
+     sudo vi /etc/opt/remi/php81/php-fpm.d/www.conf     
+     ```
+
+   * Karena kita menggunakan web server nginx maka kita rubah _**user = nginx**_ dan _**group = nginx**_ dan rubah **_listen = 127.0.0.1:9081_** jika sudah maka akan menjadi seperti di gambar berikut 
+     <br>![gambar 4](https://kawanerror.my.id/category/viral/feed/)
+
+   * Buka port 9081 agar bisa digunakan oleh service php81-php-fpm
+     ```
+     sudo semanage port -a -t http_port_t -p tcp 9081
+     ```
+
+   * Jalankan service php81
+     ```
+     sudo systemctl start php81-php-fpm
+     ```
+
+   * Enable service php81
+     ```
+     sudo systemctl enable php81-php-fpm
+     ```
+
+   * Cek status service php81 jika berjalan dengan baik maka status akan aktiv seperti di gambar berikut 
+     <br>![gambar 5](https://kawanerror.my.id/category/viral/feed/)
