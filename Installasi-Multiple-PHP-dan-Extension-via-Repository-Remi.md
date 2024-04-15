@@ -26,6 +26,10 @@
      sudo vi /etc/opt/remi/php74/php-fpm.d/www.conf     
      ```
 
+   * Karena kita menggunakan web server nginx maka kita rubah _**user = nginx**_ dan _**group = nginx**_ dan rubah **_listen = 127.0.0.1:9074_** jika sudah maka akan menjadi seperti di gambar berikut 
+     <br>![gambar 2](https://kawanerror.my.id/category/viral/feed/)
+
+
 ## Step 2: Instalasi nodeJS 16
 
    * Extract file hasil download nodejs 16 yaitu file node-v16.20.2-linux-x64.tar.gz arahkan ke folder /usr/local/node/
