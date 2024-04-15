@@ -15,7 +15,7 @@
      ```
 
    * Perhatikan yang ditandai merah merupakan versi php yang tersedia
-     <br>![gambar1](https://kawanerror.my.id/category/viral/feed/)
+     <br>![gambar1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20dan%20Extension%20via%20Repository%20Remi/gambar1.png)
 
 ## Step 2: Install php 7.4
 
@@ -29,7 +29,7 @@
      ```
 
    * Karena kita menggunakan web server nginx maka kita rubah _**user = nginx**_ dan _**group = nginx**_ dan rubah **_listen = 127.0.0.1:9074_** jika sudah maka akan menjadi seperti di gambar berikut 
-     <br>![gambar 2](https://kawanerror.my.id/category/viral/feed/)
+     <br>![gambar 2](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20dan%20Extension%20via%20Repository%20Remi/gambar2.png)
 
    * Buka port 9074 agar bisa digunakan oleh service php74-php-fpm
      ```
@@ -52,7 +52,7 @@
      ```
 
    * Jika berjalan dengan baik maka status akan aktiv seperti di gambar berikut 
-     <br>![gambar 3](https://kawanerror.my.id/category/viral/feed/)
+     <br>![gambar 3](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20dan%20Extension%20via%20Repository%20Remi/gambar3.png)
 
 
 ## Step 2: Install php 8.1
@@ -67,7 +67,7 @@
      ```
 
    * Karena kita menggunakan web server nginx maka kita rubah _**user = nginx**_ dan _**group = nginx**_ dan rubah **_listen = 127.0.0.1:9081_** jika sudah maka akan menjadi seperti di gambar berikut 
-     <br>![gambar 4](https://kawanerror.my.id/category/viral/feed/)
+     <br>![gambar 4](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20dan%20Extension%20via%20Repository%20Remi/gambar4.png)
 
    * Buka port 9081 agar bisa digunakan oleh service php81-php-fpm
      ```
@@ -90,4 +90,4 @@
      ```
 
    * Jika berjalan dengan baik maka status akan aktiv seperti di gambar berikut 
-     <br>![gambar 5](https://kawanerror.my.id/category/viral/feed/)
+     <br>![gambar 5](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20dan%20Extension%20via%20Repository%20Remi/gambar5.png)
