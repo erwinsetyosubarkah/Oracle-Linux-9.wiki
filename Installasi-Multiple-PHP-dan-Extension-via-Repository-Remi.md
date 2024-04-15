@@ -13,9 +13,18 @@
      ```
      sudo dnf module list php
      ```
+
    * Perhatikan yang ditandai merah merupakan versi php yang tersedia
      <br>![gambar1](https://kawanerror.my.id/category/viral/feed/)
 
+   * Install php versi 7.4 dan php-fpm
+     ```
+     sudo dnf install php74 php74-php-fpm
+     ```
+   * Buka file www.conf dengan menggunakan vi editor
+     ```
+     sudo vi /etc/opt/remi/php74/php-fpm.d/www.conf     
+     ```
 
 ## Step 2: Instalasi nodeJS 16
 
