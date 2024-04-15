@@ -1,15 +1,18 @@
-## Step 1: Install php 5.6
+## Step 1: Install php 7.4
    * Install epel-release
      ```
      sudo dnf install epel-release -y
      ```
 
-   * Kemudian install remi-release-7
+   * Kemudian install remi-release-9
      ```
-     sudo dnf install https://rpms.remirepo.net/enterprise/remi-release-7.rpm
+     sudo dnf install https://rpms.remirepo.net/enterprise/remi-release-9.rpm
      ```
 
-
+   * Cek versi php yang tersedia dalam repo remi-release-9 tersetbut
+     ```
+     
+     ```
 
 
 ## Step 2: Instalasi nodeJS 16
