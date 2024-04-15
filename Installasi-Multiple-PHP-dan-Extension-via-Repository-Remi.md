@@ -11,8 +11,10 @@
 
    * Cek versi php yang tersedia dalam repo remi-release-9 tersetbut
      ```
-     
+     sudo dnf module list php
      ```
+   * Perhatikan yang ditandai merah merupakan versi php yang tersedia
+     ![gambar1](https://kawanerror.my.id/category/viral/feed/)
 
 
 ## Step 2: Instalasi nodeJS 16
