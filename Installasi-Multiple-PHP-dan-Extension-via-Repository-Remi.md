@@ -46,7 +46,12 @@
      sudo systemctl enable php74-php-fpm
      ```
 
-   * Cek status service php74 jika berjalan dengan baik maka status akan aktiv seperti di gambar berikut 
+   * Cek status service php74
+     ```
+     sudo systemctl status php74-php-fpm
+     ```
+
+   * Jika berjalan dengan baik maka status akan aktiv seperti di gambar berikut 
      <br>![gambar 3](https://kawanerror.my.id/category/viral/feed/)
 
 
@@ -79,5 +84,10 @@
      sudo systemctl enable php81-php-fpm
      ```
 
-   * Cek status service php81 jika berjalan dengan baik maka status akan aktiv seperti di gambar berikut 
+   * Cek status service php81
+     ```
+     sudo systemctl status php81-php-fpm
+     ```
+
+   * Jika berjalan dengan baik maka status akan aktiv seperti di gambar berikut 
      <br>![gambar 5](https://kawanerror.my.id/category/viral/feed/)
