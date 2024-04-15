@@ -20,5 +20,6 @@
      * [Installasi PHP Extension MSQLND, MYSQLI, OPENSSL, PDO_MYSQL, XSL](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-MSQLND,-MYSQLI,-OPENSSL,-PDO_MYSQL,-XSL)
      * [Installasi PHP Extension PGSQL dan PDO_PGSQL](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-PGSQL-dan-PDO_PGSQL)
      * [Installasi PHP Extension MCRYPT](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-MCRYPT)
+     * [Installasi PHP Extension ZLIB](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-ZLIB)
    * Installasi Multiple PHP dan Extension via Repository Epel
 
