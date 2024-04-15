@@ -22,4 +22,5 @@
      * [Installasi PHP Extension MCRYPT](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-MCRYPT)
      * [Installasi PHP Extension ZLIB](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-ZLIB)
    * Installasi Multiple PHP dan Extension via Repository Epel
+   * [Install NodeJS](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Install-NodeJS)
 
