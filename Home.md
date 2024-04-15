@@ -23,4 +23,5 @@
      * [Installasi PHP Extension ZLIB](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-ZLIB)
    * Installasi Multiple PHP dan Extension via Repository Epel
    * [Install NodeJS](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Install-NodeJS)
+   * [Membuat Script untuk Merubah Environment (merubah versi PHP, versi Instantclient dan versi node)](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Membuat-Script-untuk-Merubah-Environment-(merubah-versi-PHP,-versi-Instantclient-dan-versi-node))
 
