@@ -35,11 +35,11 @@
      ```
 
    * Maka akan menghasilkan output seperti berikut
-     ![gambar 1](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/blob/main/Image/Installasi%20PHP%20Extension%20MCRYPT/gambar1.png)
+     ![gambar 1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20PHP%20Extension%20MCRYPT/gambar1.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi MCRYPT (sesuaikan dengan output masing-masing)
 
-   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Linux-Server-Fedora38/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
+   * Buka file php.ini (cara install php klik [disini](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-pada-Nginx)) dalam hal ini saya menggunakan php versi 8.1 dengan lokasi file php.ini berada pada /usr/local/php81/lib/php.ini
      ```
      sudo vi /usr/local/php81/lib/php.ini
      ``` 
