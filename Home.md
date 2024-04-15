@@ -21,7 +21,7 @@
      * [Installasi PHP Extension PGSQL dan PDO_PGSQL](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-PGSQL-dan-PDO_PGSQL)
      * [Installasi PHP Extension MCRYPT](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-MCRYPT)
      * [Installasi PHP Extension ZLIB](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-PHP-Extension-ZLIB)
-   * [Installasi Multiple PHP dan Extension via Repository Epel](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-dan-Extension-via-Repository-Epel)
+   * [Installasi Multiple PHP dan Extension via Repository Remi](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-dan-Extension-via-Repository-Remi)
    * [Install NodeJS](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Install-NodeJS)
    * [Membuat Script untuk Merubah Environment (merubah versi PHP, versi Instantclient dan versi node)](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Membuat-Script-untuk-Merubah-Environment-(merubah-versi-PHP,-versi-Instantclient-dan-versi-node))
 
