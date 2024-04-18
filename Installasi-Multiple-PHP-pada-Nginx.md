@@ -115,6 +115,12 @@
     [Install]
     WantedBy=multi-user.target
     ```
+
+  * Buka port 9081 agar bisa digunakan oleh service php81-php-fpm
+    ```
+    sudo semanage port -a -t http_port_t -p tcp 9081
+    ```
+
   * Kemudian jalankan perintah berikut
     ```
     sudo systemctl daemon-reload
@@ -235,6 +241,12 @@
     [Install]
     WantedBy=multi-user.target
     ```
+
+  * Buka port 9073 agar bisa digunakan oleh service php73-php-fpm
+    ```
+    sudo semanage port -a -t http_port_t -p tcp 9073
+    ```
+
   * Kemudian jalankan perintah berikut
     ```
     sudo systemctl daemon-reload
