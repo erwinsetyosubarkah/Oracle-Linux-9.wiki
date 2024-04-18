@@ -15,7 +15,7 @@
 
 * Silahkan lakukan installasi Fedora epel repository:
   ```
-  sudo rpm -ivh https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm
+  sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm
   ``` 
 
 * Enable repository CRB ( Code Ready Builder )
