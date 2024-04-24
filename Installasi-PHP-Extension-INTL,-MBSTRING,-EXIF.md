@@ -174,7 +174,7 @@
      ```
 
    * Maka akan menghasilkan output seperti berikut
-     ![gambar 3](hhttps://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20PHP%20Extension%20INTL%2C%20MBSTRING%2C%20EXIF/gambar3.png)
+     ![gambar 3](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20PHP%20Extension%20INTL%2C%20MBSTRING%2C%20EXIF/gambar3.png)
 
    * Perhatikan bagian yang ditandai merah merupakan folder hasil installasi EXIF (sesuaikan dengan output masing-masing)
 
