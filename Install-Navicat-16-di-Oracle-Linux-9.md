@@ -11,7 +11,7 @@
 
   * Lakukan Mount appimage file navicat
     ```
-    sudo mount -o loop ~/Desktop/navicat6-premium-en.appimage ~/Desktop/navicat16-premium-en
+    sudo mount -o loop navicat16-premium-en.appimage ~/Desktop/navicat16-premium-en
     ```
 
   * Copy hasil mounting ke forlder installasi
