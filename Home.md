@@ -8,6 +8,7 @@
    * [Konfigurasi DNF proxy pada Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Konfigurasi-DNF-proxy-pada-Oracle-Linux-9)
    * [Setting Proxy Client pada Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Setting-Proxy-Client-pada-Oracle-Linux-9)
    * [Menjalankan VSCode sebagai Root di Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Menjalankan-VSCode-sebagai-Root-di-Oracle-Linux-9)
+   * [Install Navicat 16 di Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Install-Navicat-16-di-Oracle-Linux-9)
 3. Membangun Web Server
    * [Installasi dan Konfigurasi Nginx](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-dan-Konfigurasi-Nginx)
    * Installasi Multiple PHP dan Extension via Source Code
