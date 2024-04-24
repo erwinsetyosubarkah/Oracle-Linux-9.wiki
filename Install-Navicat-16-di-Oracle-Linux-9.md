@@ -16,7 +16,7 @@
 
   * Copy hasil mounting ke forlder installasi
     ```
-    cp -r ~/Desktop/navicat16-premium-en /usr/local/navicat
+    sudo cp -r ~/Desktop/navicat16-premium-en /usr/local/navicat
     ```
 
   * lakukan unmount
