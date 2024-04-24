@@ -34,6 +34,16 @@
     sudo ln -s /usr/local/navicat/navicat16-premium-en/AppRun /usr/bin/navicat
     ```
 
+  * buka file navicat.desktop
+    ```
+    sudo vi /usr/local/navicat/navicat16-premium-en/navicat.desktop
+    ```
+
+  * ubah isi dari **_Icon=_** menjadi berikut kemudian simpan
+    ```
+    usr/local/navicat/navicat16-premium-en/navicat-icon.png
+    ```
+
   * Buat symlink untuk desktop icon
     ```
     ls -s /usr/local/navicat/navicat16-premium-en/navicat.desktop /usr/share/applications/navicat.desktop
