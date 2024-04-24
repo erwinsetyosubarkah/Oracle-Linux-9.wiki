@@ -46,5 +46,5 @@
 
   * Buat symlink untuk desktop icon
     ```
-    ls -s /usr/local/navicat/navicat16-premium-en/navicat.desktop /usr/share/applications/navicat.desktop
+    sudo ls -s /usr/local/navicat/navicat16-premium-en/navicat.desktop /usr/share/applications/navicat.desktop
     ```
