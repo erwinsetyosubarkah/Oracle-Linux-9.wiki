@@ -31,5 +31,5 @@
 
   * Buat symlink
     ```
-    sudo ln -s /usr/local/navicat/navicat16-premium-en/usr/bin/navicat /usr/bin/navicat
+    sudo ln -s /usr/local/navicat/navicat16-premium-en/AppRun /usr/bin/navicat
     ```
