@@ -33,3 +33,13 @@
     ```
     sudo ln -s /usr/local/navicat/navicat16-premium-en/AppRun /usr/bin/navicat
     ```
+
+  * Buat symlink
+    ```
+    sudo cp /usr/local/navicat/navicat16-premium-en/navicat.desktop /usr/share/applications/navicat.desktop
+    ```
+
+  * Buat buka file navicat.desktop
+    ```
+    sudo vi /usr/share/applications/navicat.desktop
+    ```
