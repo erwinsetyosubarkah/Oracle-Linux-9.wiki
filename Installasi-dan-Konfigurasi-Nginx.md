@@ -51,12 +51,12 @@
 
 * Selanjutnya, tambah kepemilikan file sehingga nginx dapat menambah, menghapus, atau memodifikasi file di direktori.
   ```
-  sudo setfacl -R -m d:u:nginx:rwx /var/www/website1.com/html
+  sudo setfacl -R -m u:nginx:rwx /var/www/website1.com/html
   ```
 
 * Ulangi proses untuk direktori web kedua (pastikan untuk mengubah nama domain) dengan mengetik
   ```
-  sudo setfacl -R -m d:u:nginx:rwx /var/www/website2.com/html
+  sudo setfacl -R -m u:nginx:rwx /var/www/website2.com/html
   ```
 
 * Jalankan perintah berikut untuk memberikan ijin konteks keamanan SELinux yang sesuai
