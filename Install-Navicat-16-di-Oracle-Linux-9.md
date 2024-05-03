@@ -58,10 +58,6 @@
   * tuliskan skrip berikut
     ```
     #!/bin/bash
-
-    # Author: NakamuraOS
-    # https://github.com/nakamuraos
-    # Latest update: 30/03/2022
     # Tested on Navicat 15.x, 16.x on Linux
 
     RED="\e[1;31m"
