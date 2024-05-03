@@ -41,7 +41,7 @@
 
   * ubah isi dari **_Icon=_** menjadi berikut kemudian simpan
     ```
-    usr/local/navicat/navicat16-premium-en/navicat-icon.png
+    /usr/local/navicat/navicat16-premium-en/navicat-icon.png
     ```
 
   * Buat symlink untuk desktop icon
