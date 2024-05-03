@@ -50,6 +50,12 @@
     ```
 
   * Script untuk reset trial navicat
+  * Buat file baru dan letakan di directory home dengan perintah berikut
+    ```
+    sudo vi /home/reset-trial-navicat.sh
+    ```
+  
+  * tuliskan skrip berikut
     ```
     #!/bin/bash
 
@@ -89,3 +95,14 @@
       echo "Aborted."
     fi
     ```
+
+  * Kemudian simpan dan set file reset-trial-navicat.sh menjadi executable dengan cara
+    ```
+    sudo chmod +x /home/reset-trial-navicat.sh
+    ```
+
+  * Jalankan script tersebut setiap kali trial habis
+    ```
+    /home/reset-trial-navicat.sh
+    ```
+  
