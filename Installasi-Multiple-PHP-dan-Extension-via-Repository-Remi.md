@@ -16,12 +16,27 @@
 
    * Perhatikan yang ditandai merah merupakan versi php yang tersedia
      <br>![gambar1](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/blob/main/Images/Installasi%20Multiple%20PHP%20dan%20Extension%20via%20Repository%20Remi/gambar1.png)
+## Step 2: Install Instantclient
 
-## Step 2: Install php 7.4
+   * Kunjungi website [oracle](https://www.oracle.com/id/database/technologies/instant-client/linux-x86-64-downloads.html) untuk mendownload instantclient
+     
+   * Lalu download [oracle-instantclient-basic-21.12.0.0.0-1.el9.x86_64.rpm](https://download.oracle.com/otn_software/linux/instantclient/2112000/el9/oracle-instantclient-basic-21.12.0.0.0-1.el9.x86_64.rpm) dan [oracle-instantclient-devel-21.12.0.0.0-1.el9.x86_64.rpm](https://download.oracle.com/otn_software/linux/instantclient/2112000/el9/oracle-instantclient-devel-21.12.0.0.0-1.el9.x86_64.rpm)
+
+   * Install instantclient basic dengan berikut
+     ```
+     sudo dnf install oracle-instantclient-basic-21.12.0.0.0-1.el9.x86_64.rpm
+     ```
+
+   * Install instantclient devel dengan berikut
+     ```
+     sudo dnf install oracle-instantclient-devel-21.12.0.0.0-1.el9.x86_64.rpm
+     ```
+
+## Step 3: Install php 7.4
 
    * Install php versi 7.4 dan php-fpm
      ```
-     sudo dnf install php74 php74-php-fpm
+     sudo dnf install php74 php74-php-fpm php74-php-oci8
      ```
    * Buka file www.conf dengan menggunakan vi editor
      ```
@@ -59,7 +74,7 @@
 
    * Install php versi 8.1 dan php-fpm
      ```
-     sudo dnf install php81 php81-php-fpm
+     sudo dnf install php81 php81-php-fpm php81-php-oci8
      ```
    * Buka file www.conf dengan menggunakan vi editor
      ```
