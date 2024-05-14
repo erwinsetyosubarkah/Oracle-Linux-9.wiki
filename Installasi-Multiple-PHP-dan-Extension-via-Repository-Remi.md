@@ -36,7 +36,7 @@
 
    * Install php versi 7.4 dan php-fpm
      ```
-     sudo dnf install php74 php74-php-fpm php74-php-oci8
+     sudo dnf install php74 php74-php-fpm php74-php-oci8 php74-php-mysql
      ```
    * Buka file www.conf dengan menggunakan vi editor
      ```
@@ -74,7 +74,7 @@
 
    * Install php versi 8.1 dan php-fpm
      ```
-     sudo dnf install php81 php81-php-fpm php81-php-oci8
+     sudo dnf install php81 php81-php-fpm php81-php-oci8 php81-php-mysql
      ```
    * Buka file www.conf dengan menggunakan vi editor
      ```
