@@ -25,4 +25,4 @@
    * [Installasi Multiple PHP dan Extension via Repository Remi](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Installasi-Multiple-PHP-dan-Extension-via-Repository-Remi)
    * [Install NodeJS](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Install-NodeJS)
    * [Membuat Script untuk Merubah Environment (merubah versi PHP, versi Instantclient dan versi node)](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Membuat-Script-untuk-Merubah-Environment-(merubah-versi-PHP,-versi-Instantclient-dan-versi-node))
-
+   * [Cara Menambahkan Repository Baru Pada Oracle Linux 9](https://github.com/erwinsetyosubarkah/Oracle-Linux-9/wiki/Cara-Menambahkan-Repository-Baru-Pada-Oracle-Linux-9)
