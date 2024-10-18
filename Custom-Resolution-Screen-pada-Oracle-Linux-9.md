@@ -15,7 +15,7 @@
      sudo vi /etc/default/grub
      ```
 
-   * Ubah isi dari baris _GRUB_CMDLINE_LINUX_DEFAULT_ menjadi seperti berikut:
+   * Ubah isi dari baris **GRUB_CMDLINE_LINUX_DEFAULT** menjadi seperti berikut:
      ```
      GRUB_CMDLINE_LINUX_DEFAULT="quiet video=VGA-1:1280x1024@60"
      ```
