@@ -1,5 +1,5 @@
 # Custom Resolution Screen pada Oracle Linux 9
-  1. Cara Pertama
+  ## 1. Cara Pertama
    * cara ini hanya bisa digunakan untuk desktop x11 pada gnome atau plasma jadi pastikan ketika login rubah ke x11 plasma atau x11 gnome
    * Install xrandr
      ```
